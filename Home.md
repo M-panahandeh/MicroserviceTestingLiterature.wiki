@@ -51,3 +51,20 @@
 •	PR25 presents a problem detection method using the monitoring of performance metrics. This method traces information through the network and creates a deployment profile for microservices cooperating in a request. Then, it classifies the created profile as an existing, extension, update, or a subset profile by comparing it with existing profiles. The performance metrics is tracked for the classified profile. This information helps the developer to analyze performance and decide about the deploying a new version or rolling back to the previous one. Using the classification of microservice profiles in analyzing the performance of an application is a unique idea.    
 
 •	PR26 presents a test method for managing container testing. Emphasizing on the monitoring and evaluating containers has not been addressed in other studies, and this is one of the noticeable contributions of this work. A container crash during the test can cause a need for restarting the software container. Moreover, the container filesystem may be lost after a crash, which extends fixing time. The proposed idea in PR26 comprises two components, a test manager and a test controller which respectively deals with creating and monitoring the test container tasks. The test manager creates a test container image on the host with test artifacts and dependencies. Then, the manager populates a directory with sets of tests and mounts the directory to the test container. The manager is also responsible of running, starting and killing the container. The other component is test controller associated with the test container. The test controller executes the set of tests and applications inside of the container, monitors the test results, stores results in the directory, and provides feedbacks to the developer. Since the directory is not located inside of the test container, container crashes have no impact on the test scripts and changes in the tests are ineffective in the container structure as well. Therefore, the container does not need to be rebuilt for any change or update in the tests. However, the detail of test scripts is not discussed in this research. In fact, this study does not suggest test types which can reveal container root causes or anomalies.
+
+
+REFERENCES
+
+[69]	Aguilera, M. K., Chen, W., & Toueg, S. (2000). Failure detection and consensus in the crash-recovery model. Distributed computing, 13(2), 99-125. 
+
+[70]	Khandakar, Y. (2009). Automatic ARIMA Forecasting (Doctoral dissertation). Monash University).
+
+[71]	Chatfield, C. (1978). The Holt‐winters forecasting procedure. Journal of the Royal Statistical Society: Series C (Applied Statistics), 27(3), 264-279.
+
+[72]	Pitakrat, T., Okanović, D., van Hoorn, A., & Grunske, L. (2018). Hora: Architecture-aware online failure prediction. Journal of Systems and Software, 137, 669-685.
+
+[73]	Bielefeld, T. C. (2012). Online performance anomaly detection for large-scale software systems (Doctoral dissertation, Kiel University). Kiel University.
+
+[74]	Frotscher, T. (2013). Architecture-based multivariate anomaly detection for software systems (Doctoral dissertation). Kiel University.
+
+[75]	Marwede, N., Rohr, M., van Hoorn, A., & Hasselbring, W. (2009, March). Automatic failure diagnosis support   in distributed large-scale software systems based on timing behavior anomaly correlation. In 2009 13th European Conference on Software Maintenance and Reengineering (pp. 47-58).
